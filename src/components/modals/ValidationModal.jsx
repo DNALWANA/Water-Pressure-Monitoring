@@ -43,7 +43,7 @@ export default function ValidationModal({ alarm, onClose, onValidate }) {
             <div><p className="text-[10px] text-slate-500 uppercase font-semibold">Alarm ID</p><p className="font-bold">{alarm.id}</p></div>
             <div><p className="text-[10px] text-slate-500 uppercase font-semibold">Segmen</p><p className="font-bold">{alarm.segment}</p></div>
             <div><p className="text-[10px] text-slate-500 uppercase font-semibold">Waktu Deteksi</p><p className="font-medium text-xs">{alarm.time}</p></div>
-            <div><p className="text-[10px] text-slate-500 uppercase font-semibold">Selisih Debit</p><p className="font-bold text-red-600">{alarm.diff} L/min</p></div>
+            <div><p className="text-[10px] text-slate-500 uppercase font-semibold">Selisih Debit</p><p className="font-bold text-red-600">{alarm.diff} mL/min</p></div>
           </div>
 
           {isViewMode ? (

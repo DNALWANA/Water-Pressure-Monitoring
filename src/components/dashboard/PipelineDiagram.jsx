@@ -17,9 +17,9 @@ const PipelineRow = ({ segNumber, title, sourceLabel, destLabel, type, flowA, fl
         </div>
         <div className={`text-[11px] font-bold flex items-center gap-1 ${isLeak ? 'text-red-600' : 'text-green-600'}`}>
           {isLeak ? (
-            <><AlertTriangle size={12}/> Indikasi Kebocoran: -{diff} L/min</>
+            <><AlertTriangle size={12}/> Indikasi Kebocoran: -{diff} mL/min</>
           ) : (
-            <><CheckCircle2 size={12}/> Normal (Selisih {diff} L/min)</>
+            <><CheckCircle2 size={12}/> Normal (Selisih {diff} mL/min)</>
           )}
         </div>
       </div>
@@ -56,7 +56,7 @@ const PipelineRow = ({ segNumber, title, sourceLabel, destLabel, type, flowA, fl
               <div className="w-full border-t-2 border-dashed border-red-500"></div>
               {/* Label Bocor Melayang */}
               <div className="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 bg-red-600 text-white text-[9px] font-bold px-2.5 py-1 rounded-full shadow-md z-10 flex items-center gap-1">
-                <AlertTriangle size={10}/> BOCOR -{diff} L/min
+                <AlertTriangle size={10}/> BOCOR -{diff} mL/min
               </div>
             </>
           ) : (

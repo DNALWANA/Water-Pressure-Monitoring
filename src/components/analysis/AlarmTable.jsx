@@ -49,9 +49,9 @@ export default function AlarmTable({ alarms, onValidate, onView, onReset }) {
                   <p className="text-[10px] text-slate-500">{alarm.time}</p>
                 </td>
                 <td className="p-3 font-semibold text-slate-700">{alarm.segment}</td>
-                <td className="p-3 text-blue-600 font-semibold">{alarm.sensorA} L/min</td>
-                <td className="p-3 text-slate-500">{alarm.sensorB} L/min</td>
-                <td className="p-3 text-red-500 font-bold">{alarm.diff} L/min</td>
+                <td className="p-3 text-blue-600 font-semibold">{alarm.sensorA} mL/min</td>
+                <td className="p-3 text-slate-500">{alarm.sensorB} mL/min</td>
+                <td className="p-3 text-red-500 font-bold">{alarm.diff} mL/min</td>
                 <td className="p-3">
                   <span className={`px-2 py-1 rounded text-[10px] font-bold ${alarm.status === 'Menunggu Validasi' ? 'bg-yellow-100 text-yellow-700' : alarm.status === 'Kebocoran Terbukti' ? 'bg-red-100 text-red-700' : 'bg-green-100 text-green-700'}`}>
                     {alarm.status}

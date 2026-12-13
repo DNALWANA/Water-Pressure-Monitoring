@@ -23,12 +23,12 @@ const SegmentCard = ({ data }) => {
       <div className="bg-slate-50 p-3 rounded-lg flex justify-between">
         <div>
           <p className="text-[10px] text-slate-500 font-semibold uppercase">Flow A (Masuk)</p>
-          <p className="text-lg font-bold text-blue-600">{data.flowA.toFixed(1)} <span className="text-xs text-slate-500 font-normal">L/min</span></p>
+          <p className="text-lg font-bold text-blue-600">{data.flowA.toFixed(1)} <span className="text-xs text-slate-500 font-normal">mL/min</span></p>
           <p className="text-[9px] text-slate-400 mt-0.5">Sensor YF-S201 #0{data.id*2-1}</p>
         </div>
         <div className="text-right">
           <p className="text-[10px] text-slate-500 font-semibold uppercase">Flow B (Keluar)</p>
-          <p className="text-lg font-bold text-slate-700">{data.flowB.toFixed(1)} <span className="text-xs text-slate-500 font-normal">L/min</span></p>
+          <p className="text-lg font-bold text-slate-700">{data.flowB.toFixed(1)} <span className="text-xs text-slate-500 font-normal">mL/min</span></p>
           <p className="text-[9px] text-slate-400 mt-0.5">Sensor YF-S201 #0{data.id*2}</p>
         </div>
       </div>
@@ -37,7 +37,7 @@ const SegmentCard = ({ data }) => {
         <div className="flex justify-between text-[11px] font-semibold mb-1">
           <span className="text-slate-600">Selisih Aliran (|A - B|):</span>
           <span className={isLeak ? 'text-red-500' : 'text-green-500'}>
-            {diff.toFixed(1)} L/min {isLeak ? '(> 2.0)' : '(< 2.0)'}
+            {diff.toFixed(1)} mL/min {isLeak ? '(> 2.0)' : '(< 2.0)'}
           </span>
         </div>
         <div className="w-full h-2 bg-slate-100 rounded-full flex overflow-hidden">
