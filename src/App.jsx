@@ -11,7 +11,7 @@ import AccuracyChart from './components/analysis/AccuracyChart';
 import AlarmTable from './components/analysis/AlarmTable';
 import ValidationModal from './components/modals/ValidationModal';
 import { useAlarmStats } from './hooks/useAlarmStats';
-import { INITIAL_ALARMS, SEGMENTS } from './data/DummyData';
+import { INITIAL_ALARMS, SEGMENTS } from './data/Dummydata';
 
 // ==========================================
 // KONFIGURASI SUPABASE (GANTI DENGAN PUNYAMU)
