@@ -11,13 +11,13 @@ import AccuracyChart from './components/analysis/AccuracyChart';
 import AlarmTable from './components/analysis/AlarmTable';
 import ValidationModal from './components/modals/ValidationModal';
 import { useAlarmStats } from './hooks/useAlarmStats';
-import { INITIAL_ALARMS, SEGMENTS } from './data/Dummydata';
+import { INITIAL_ALARMS, SEGMENTS } from './data/dummydata';
 
 // ==========================================
 // KONFIGURASI SUPABASE (GANTI DENGAN PUNYAMU)
 // ==========================================
 const supabaseUrl = 'https://bvnwdyiunzmsaryoxfgt.supabase.co';
-const supabaseAnonKey = 'sb_publishable_NjX1Q9IVW-EjZ_mNQxxvdP'; // Pastikan disalin FULL
+const supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ2bndkeWl1bnptc2FyeW94Zmd0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcxNTYzMDUsImV4cCI6MjExMjczMjMwNX0.nOIFAZ_-BROG-sEedHRbAdESi5jw7EOs-OcKpY_zi7k'; // Pastikan disalin FULL
 const supabase = createClient(supabaseUrl, supabaseAnonKey);
 
 export default function App() {
